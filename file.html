@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+         <!-- displays site properly based on user's device -->
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Newsletter sign-up form with success message</title>
+    <link rel="stylesheet" href="./style.css" />
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="styles.css"/>
+    </head>
+    <body class="bg-[var(--Blue-700)] w-[375px] sm:w-[1440px]">
+        <div
+      class="w-full sm:w-[900px] sm:my-50 sm:mx-auto bg-white flex flex-col sm:flex-row justify-between items-center sm:p-5 sm:rounded-[25px]"
+    >
+      <img
+        src="./assets/images/illustration-sign-up-mobile.svg"
+        alt=""
+        class="sm:hidden block"
+      />
+      <!-- ======================== -->
+      <div class="p-7.5 flex flex-col gap-7.5">
+        <div class="flex flex-col gap-5">
+          <h1 class="text-[var(--Blue-800)] text-[50px] font-bold">
+            Stay updated!
+          </h1>
+          <p>Join 60,000+ product managers receiving monthly updates on:</p>
+          <div class="flex flex-col gap-3.5">
+            <div class="flex gap-2.5 items-start sm:items-center">
+              <img src="./assets/images/icon-list.svg" alt="" />
+              <p class="text-[16px] text-[var(--Blue-800)] font-normal">
+                Product discovery and building what matters
+              </p>
+            </div>
+            <div class="flex gap-2.5 items-start sm:items-center">
+              <img src="./assets/images/icon-list.svg" alt="" />
+              <p class="text-[16px] text-[var(--Blue-800)] font-normal">
+                Measuring to ensure updates are a success
+              </p>
+            </div>
+            <div class="flex gap-2.5 items-center">
+              <img src="./assets/images/icon-list.svg" alt="" />
+              <p class="text-[16px] text-[var(--Blue-800)] font-normal">
+                And much more!
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <form action="" class="flex flex-col gap-5">
+          <div class="flex flex-col gap-[5px]">
+            <label class="text-[14px] font-bold text-[var(--Blue-800)]" for=""
+              >Email address</label
+            >
+            <input
+              type="email"
+              placeholder="email@company.com"
+              class="w-full p-5 rounded-[10px] cursor-pointer text-[var(--Blue-800)] border border-[var(--Grey)] placeholder:text-[var(--Grey)]"
+            />
+          </div>
+          <button
+            class="w-full p-5 rounded-[10px] cursor-pointer bg-[var(--Blue-800)] text-white"
+          >
+            Subscribe to monthly newsletter
+          </button>
+        </form>
+      </div>
+      <!-- =========================================== -->
+      <img
+        src="./assets/images/illustration-sign-up-desktop.svg"
+        alt=""
+        class="sm:block hidden"
+      />
+    </div>
+
+    <!-- Thanks for subscribing! A confirmation email has been sent to
+    ash@loremcompany.com. Please open it and click the button inside to confirm
+    your subscription. Dismiss message -->
+        
+        
+        <script src="" async defer></script>
+    </body>
+</html>
